@@ -83,3 +83,4 @@ if st.button("이탈 여부 예측하기"):
         st.error(f"🚨 이 고객은 이탈할 확률이 높습니다! (확률: {probability*100:.2f}%)")
     else:
         st.success(f"✅ 이 고객은 유지될 가능성이 높습니다. (유지 확률: {(1-probability)*100:.2f}%)")
+
